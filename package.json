@@ -1,0 +1,5 @@
+{
+  "name": "catur",
+  "private": true,
+  "devDependencies": { "wrangler": "^4" }
+}
